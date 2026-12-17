@@ -1,0 +1,664 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Git・AI・VS Codeを活用し、企画から制作、公開までを実践的に学ぶWebサイト制作講義の紹介。"
+  >
+
+  <title>Git・AIによる近代型Webサイト制作</title>
+
+  <!-- リセットCSS -->
+  <link rel="stylesheet" href="css/reset.css">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+  <!-- =========================
+       Header
+  ========================= -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="site-logo">Web Production with Git & AI</a>
+
+      <nav class="global-nav">
+        <ul>
+          <li><a href="#background">時代背景</a></li>
+          <li><a href="#features">講義の特徴</a></li>
+          <li><a href="#ai">AI活用</a></li>
+          <li><a href="#outcomes">学習成果</a></li>
+          <li><a href="#pages">GitHub Pages</a></li>
+          <li><a href="#curriculum">カリキュラム</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- =========================
+         Hero
+    ========================= -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <span class="hero-label">WEB PRODUCTION × GIT × AI</span>
+
+        <h1>Git・AIによる<br>近代型Webサイト制作</h1>
+
+        <p class="hero-subtitle">
+          バイブコーディングとAIエージェントで変わるWeb制作
+        </p>
+
+        <p class="hero-description">
+          VS Codeを中心に、Git・GitHub・AIを活用したWebサイト制作を学びます。
+          企画・設計からコーディング、バージョン管理、インターネット公開まで、
+          現代のWeb制作に必要な一連の工程を実践的に習得します。
+        </p>
+
+        <div class="hero-keywords">
+          <span>Git / GitHub</span>
+          <span>VS Code</span>
+          <span>GitHub Copilot</span>
+          <span>バイブコーディング</span>
+          <span>AIエージェント</span>
+          <span>GitHub Pages</span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         1. Background
+    ========================= -->
+    <section class="section" id="background">
+      <div class="container">
+        <div class="section-heading">
+          <span class="en">Background</span>
+          <h2>Web制作を取り巻く環境の変化</h2>
+          <p>AIの登場により、Webサイトの作り方や求められるスキルが変化しています。</p>
+        </div>
+
+        <div class="background-grid">
+
+          <article class="background-card">
+            <span class="number">01 / AI TECHNOLOGY</span>
+            <h3>生成AIの急速な普及</h3>
+            <p>
+              AIがHTML・CSS・JavaScriptなどのコードを生成できるようになり、
+              プログラミングやWeb制作の進め方が大きく変化しています。
+            </p>
+          </article>
+
+          <article class="background-card">
+            <span class="number">02 / VIBE CODING</span>
+            <h3>バイブコーディングの登場</h3>
+            <p>
+              AIと対話しながら、作りたいものを言葉で伝えてコードを生成・修正する
+              新しい制作スタイルが広がっています。
+            </p>
+          </article>
+
+          <article class="background-card">
+            <span class="number">03 / AI AGENT</span>
+            <h3>AIエージェントへの進化</h3>
+            <p>
+              AIがコードを提案するだけでなく、ファイルの編集や複数の作業を
+              まとめて実行する仕組みが登場しています。
+            </p>
+          </article>
+
+          <article class="background-card">
+            <span class="number">04 / HUMAN SKILLS</span>
+            <h3>人間に求められる役割の変化</h3>
+            <p>
+              コードを書く力だけでなく、目的を考える力、AIに適切な指示を出す力、
+              生成されたコードを確認・修正する力が重要になっています。
+            </p>
+          </article>
+
+          <article class="background-card">
+            <span class="number">05 / VERSION CONTROL</span>
+            <h3>制作データの管理と共有</h3>
+            <p>
+              Git・GitHubを使った変更履歴の管理やデータの共有は、
+              個人制作からチーム制作まで幅広く活用されています。
+            </p>
+          </article>
+
+          <article class="background-card">
+            <span class="number">06 / FREE PUBLISHING</span>
+            <h3>無料公開環境の活用</h3>
+            <p>
+              GitHub Pagesなどを利用することで、レンタルサーバーを契約せずに
+              Webサイトを公開できる環境も整っています。
+            </p>
+          </article>
+
+        </div>
+
+        <div class="message-box">
+          <strong>
+            AIを使うだけでなく、AIと協働しながらWebサイトを制作できる人材を目指す。
+          </strong>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         2. Features
+    ========================= -->
+    <section class="section section-white" id="features">
+      <div class="container">
+        <div class="section-heading">
+          <span class="en">Features</span>
+          <h2>講義の特徴</h2>
+          <p>制作の基本を大切にしながら、AIを活用した現代的な制作方法を学びます。</p>
+        </div>
+
+        <div class="feature-grid">
+
+          <article class="feature-card">
+            <div class="feature-icon">AI</div>
+            <h3>バイブコーディングの実践</h3>
+            <p>
+              AIに自然な言葉で指示を出し、コードの生成・修正を繰り返しながら
+              Webサイトを制作する方法を学びます。
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">AG</div>
+            <h3>AIエージェントの活用</h3>
+            <p>
+              具体的な作業をAIに依頼し、ファイル編集や複数の工程を進める
+              AIエージェントの活用方法を学びます。
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">01</div>
+            <h3>企画・設計からのWeb制作</h3>
+            <p>
+              いきなりコードを書くのではなく、サイトの目的や構成、
+              デザインを考えてから制作を進めます。
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">02</div>
+            <h3>Gitによるバージョン管理</h3>
+            <p>
+              制作データの変更履歴を記録し、過去の状態を確認したり、
+              必要に応じて元に戻したりする方法を学びます。
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">03</div>
+            <h3>GitHubによるデータ管理</h3>
+            <p>
+              制作したWebサイトをGitHubに保存し、バックアップや
+              共有、継続的な管理を行う方法を学びます。
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">04</div>
+            <h3>GitHub Pagesによる無料公開</h3>
+            <p>
+              GitHubに保存したWebサイトをインターネット上に公開し、
+              制作物をポートフォリオとして活用する方法を学びます。
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         3. AI Usage
+    ========================= -->
+    <section class="section" id="ai">
+      <div class="container">
+        <div class="section-heading">
+          <span class="en">AI Utilization</span>
+          <h2>AI活用の3つのステップ</h2>
+          <p>
+            AIに質問する段階から、AIと共同で制作し、作業を任せる段階へと進みます。
+          </p>
+        </div>
+
+        <div class="ai-steps">
+
+          <article class="ai-step">
+            <span class="step-number">STEP 01</span>
+            <h3>AIに質問する</h3>
+            <p>
+              分からないコードやエラーについてAIに質問し、
+              説明や解決方法を得る基本的な使い方を学びます。
+            </p>
+            <div class="example">
+              例：このCSSの意味を説明して。<br>
+              例：このエラーの原因を教えて。
+            </div>
+          </article>
+
+          <article class="ai-step">
+            <span class="step-number">STEP 02</span>
+            <h3>バイブコーディング</h3>
+            <p>
+              作りたいWebサイトや機能を言葉で伝え、
+              AIとの対話を通じてコードを生成・修正していきます。
+            </p>
+            <div class="example">
+              例：画面上部に固定されるナビゲーションを作って。<br>
+              例：スマートフォン表示に対応させて。
+            </div>
+          </article>
+
+          <article class="ai-step">
+            <span class="step-number">STEP 03</span>
+            <h3>AIエージェント</h3>
+            <p>
+              目的や作業内容を伝え、AIにファイルの編集や複数の作業を
+              まとめて進めてもらう方法を学びます。
+            </p>
+            <div class="example">
+              例：ヘッダーの構造を確認し、ナビゲーションを修正して。<br>
+              例：必要なCSSを追加して。
+            </div>
+          </article>
+
+        </div>
+
+        <div class="ai-note">
+          <strong>AIに任せきりにしないことが重要</strong>
+          AIが生成・編集したコードをそのまま採用するのではなく、
+          内容を確認し、ブラウザで動作を検証し、必要に応じて修正する力も身につけます。
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         4. Benefits
+    ========================= -->
+    <section class="section section-white" id="benefits">
+      <div class="container">
+        <div class="section-heading">
+          <span class="en">Benefits</span>
+          <h2>受講するメリット</h2>
+          <p>Web制作の知識に加え、AIを活用した効率的な制作方法を身につけます。</p>
+        </div>
+
+        <ul class="benefit-list">
+          <li>AIを活用したコード生成・修正ができる</li>
+          <li>自然な言葉でAIに指示を出す方法が分かる</li>
+          <li>バイブコーディングによる制作を体験できる</li>
+          <li>AIエージェントに作業を依頼できる</li>
+          <li>生成されたコードの内容を確認・修正できる</li>
+          <li>Gitを使って制作データの変更履歴を管理できる</li>
+          <li>GitHubを使って作品を保存・共有できる</li>
+          <li>GitHub Pagesを利用して無料で作品を公開できる</li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         5. Outcomes
+    ========================= -->
+    <section class="section" id="outcomes">
+      <div class="container">
+        <div class="section-heading">
+          <span class="en">Learning Outcomes</span>
+          <h2>習得できるスキル</h2>
+          <p>企画から公開まで、Webサイト制作の一連の工程を実践できることを目指します。</p>
+        </div>
+
+        <div class="outcome-grid">
+
+          <article class="outcome-card">
+            <strong>AIの活用</strong>
+            <p>AIに適切な指示を出し、コードの生成や修正を依頼できる。</p>
+          </article>
+
+          <article class="outcome-card">
+            <strong>サイトの企画・設計</strong>
+            <p>Webサイトの目的や構成を考え、制作内容を整理できる。</p>
+          </article>
+
+          <article class="outcome-card">
+            <strong>HTML・CSS</strong>
+            <p>HTMLとCSSを使ってWebページを制作できる。</p>
+          </article>
+
+          <article class="outcome-card">
+            <strong>JavaScript</strong>
+            <p>メニューやタブ切り替えなどの機能を実装できる。</p>
+          </article>
+
+          <article class="outcome-card">
+            <strong>画像・SVG制作</strong>
+            <p>ロゴやファビコンなどの素材を用意して利用できる。</p>
+          </article>
+
+          <article class="outcome-card">
+            <strong>Gitによる管理</strong>
+            <p>変更履歴を記録し、過去の状態を確認・復元できる。</p>
+          </article>
+
+          <article class="outcome-card">
+            <strong>GitHubの活用</strong>
+            <p>制作データを保存し、変更履歴を管理しながら、ほかの人と共有できる。</p>
+          </article>
+
+          <article class="outcome-card">
+            <strong>Webサイトの公開</strong>
+            <p>GitHub Pagesを利用してWebサイトを公開できる。</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         6. Skills
+    ========================= -->
+    <section class="section section-white" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <span class="en">Skills</span>
+          <h2>身につく4つの力</h2>
+          <p>単にWebサイトを作るだけでなく、制作を継続するための力も養います。</p>
+        </div>
+
+        <div class="skill-grid">
+
+          <article class="skill-card">
+            <span class="skill-number">SKILL 01</span>
+            <h3>AI活用力</h3>
+            <p>
+              AIへの指示、コード生成、修正依頼、
+              AIエージェントへの作業依頼。
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-number">SKILL 02</span>
+            <h3>Web制作力</h3>
+            <p>
+              企画・設計、HTML・CSS・JavaScript、
+              画像素材の活用。
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-number">SKILL 03</span>
+            <h3>コード理解力</h3>
+            <p>
+              AIが生成したコードの確認、
+              デバッグ、改善、動作検証。
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-number">SKILL 04</span>
+            <h3>管理・運用力</h3>
+            <p>
+              Gitによる履歴管理、GitHubでの共有、
+              Webサイトの公開。
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         7. GitHub Pages
+    ========================= -->
+    <section class="section" id="pages">
+      <div class="container">
+        <div class="section-heading">
+          <span class="en">Free Publishing</span>
+          <h2>GitHub Pagesによる公開とコスト削減</h2>
+          <p>レンタルサーバーを利用しなくても、Webサイトを公開できる方法があります。</p>
+        </div>
+
+        <div class="pages-intro">
+          <p>
+            GitHub Pagesは、GitHubに保存したHTML・CSS・JavaScriptなどの
+            静的なWebサイトを公開できるサービスです。
+            <strong>GitHub Freeの公開リポジトリを利用すれば、無料で公開できます。</strong>
+          </p>
+        </div>
+
+        <div class="comparison-wrap">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>比較項目</th>
+                <th>レンタルサーバー</th>
+                <th>GitHub Pages</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>基本利用料</th>
+                <td>一般的に月額・年額費用が必要</td>
+                <td>対象の公開リポジトリなら無料</td>
+              </tr>
+              <tr>
+                <th>HTML・CSS</th>
+                <td>利用可能</td>
+                <td>利用可能</td>
+              </tr>
+              <tr>
+                <th>JavaScript</th>
+                <td>利用可能</td>
+                <td>利用可能</td>
+              </tr>
+              <tr>
+                <th>PHP</th>
+                <td>対応環境で利用可能</td>
+                <td>利用不可</td>
+              </tr>
+              <tr>
+                <th>データベース</th>
+                <td>対応環境で利用可能</td>
+                <td>標準では利用不可</td>
+              </tr>
+              <tr>
+                <th>公開・更新</th>
+                <td>サーバーへのファイル転送など</td>
+                <td>GitHubへの変更反映を利用</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="pages-points">
+
+          <article class="pages-point">
+            <h3>学校・教育機関のメリット</h3>
+            <p>
+              受講生ごとのレンタルサーバー契約や維持費を抑えられます。
+              GitHubを通じて制作データを一元的に管理しやすくなります。
+            </p>
+          </article>
+
+          <article class="pages-point">
+            <h3>受講生のメリット</h3>
+            <p>
+              サーバー費用をかけずに自分の作品を公開できます。
+              講義終了後もポートフォリオとして活用できます。
+            </p>
+          </article>
+
+        </div>
+
+        <div class="caution">
+          <strong>利用上の注意：</strong>
+          GitHub Pagesは静的サイト向けのサービスです。
+          PHPなどのサーバー側プログラムやデータベースを利用するWebシステムには適していません。
+          また、公開したWebサイトの内容は誰でも閲覧できるため、個人情報や非公開情報を掲載しないようにします。
+          独自ドメインを利用する場合は、別途ドメイン取得費用が必要になることがあります。
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         8. Curriculum
+    ========================= -->
+    <section class="section section-white" id="curriculum">
+      <div class="container">
+        <div class="section-heading">
+          <span class="en">Curriculum</span>
+          <h2>講義内容への組み込み</h2>
+          <p>基礎から段階的に学び、最終的にWebサイトの完成・公開を目指します。</p>
+        </div>
+
+        <div class="curriculum-list">
+
+          <article class="curriculum-item">
+            <div class="curriculum-period">基礎学習</div>
+            <div class="curriculum-content">
+              <h3>制作環境・Git・GitHubの基本</h3>
+              <p>
+                VS Codeの環境設定、Gitの基本操作、GitHubとの連携、
+                制作データの保存・共有方法を学びます。
+              </p>
+              <span class="tag">制作環境を整える</span>
+            </div>
+          </article>
+
+          <article class="curriculum-item">
+            <div class="curriculum-period">企画・設計</div>
+            <div class="curriculum-content">
+              <h3>Webサイトの企画・設計</h3>
+              <p>
+                サイトの目的、ターゲット、ページ構成、掲載内容、
+                デザインの方向性を整理します。
+              </p>
+              <span class="tag">制作の方針を決める</span>
+            </div>
+          </article>
+
+          <article class="curriculum-item">
+            <div class="curriculum-period">AI活用</div>
+            <div class="curriculum-content">
+              <h3>バイブコーディングの基礎</h3>
+              <p>
+                GitHub Copilotの基本操作やプロンプトの書き方を学び、
+                AIとの対話を通じてコードを生成・修正します。
+              </p>
+              <span class="tag">AIと対話しながら制作する</span>
+            </div>
+          </article>
+
+          <article class="curriculum-item">
+            <div class="curriculum-period">AI活用</div>
+            <div class="curriculum-content">
+              <h3>AIエージェントの活用</h3>
+              <p>
+                AIに具体的な作業を依頼し、ファイル編集や複数工程の実行を体験します。
+                作業結果の確認や修正方法も学びます。
+              </p>
+              <span class="tag">AIに作業を依頼する</span>
+            </div>
+          </article>
+
+          <article class="curriculum-item">
+            <div class="curriculum-period">Web制作</div>
+            <div class="curriculum-content">
+              <h3>HTML・CSS・JavaScriptによる実装</h3>
+              <p>
+                サイトの基本構造、レイアウト、レスポンシブ対応、
+                メニューやタブ切り替えなどの機能を実装します。
+                ロゴやファビコンなどの素材も活用します。
+              </p>
+              <span class="tag">Webサイトを完成させる</span>
+            </div>
+          </article>
+
+          <article class="curriculum-item">
+            <div class="curriculum-period">管理・公開</div>
+            <div class="curriculum-content">
+              <h3>Git・GitHubによる管理とGitHub Pagesでの公開</h3>
+              <p>
+                制作中の変更履歴を管理し、GitHubに保存します。
+                最後にGitHub Pagesを利用してWebサイトを公開します。
+              </p>
+              <span class="tag">完成した作品を公開する</span>
+            </div>
+          </article>
+
+          <article class="curriculum-item">
+            <div class="curriculum-period">最終課題</div>
+            <div class="curriculum-content">
+              <h3>オリジナルWebサイトの制作・発表</h3>
+              <p>
+                企画から公開までの工程を実践し、
+                完成したWebサイトをポートフォリオとして提示します。
+              </p>
+              <span class="tag">学習成果を形にする</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         Closing
+    ========================= -->
+    <section class="closing">
+      <div class="container">
+        <h2>
+          AIを使いこなし、<br>
+          自分の力でWebサイトを制作する。
+        </h2>
+
+        <p>
+          Git・GitHub・VS Code・AIを活用し、<br>
+          これからのWeb制作に必要な知識と実践力を身につけます。
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- =========================
+       Footer
+  ========================= -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; Git・AIによる近代型Webサイト制作</p>
+    </div>
+  </footer>
+
+</body>
+</html>
