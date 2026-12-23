@@ -13,7 +13,8 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
 
   <!-- MY CSS -->
   <link rel="stylesheet" href="css/style.css">
@@ -23,16 +24,17 @@
   <!-- =========================
        Header
   ========================= -->
-  <header class="header">
+  <header class="header" id="top">
     <div class="container header-inner">
-      <a href="#" class="site-logo">Web Production with Git & AI</a>
+      <a href="#top" class="site-logo">Web Production with Git &amp; AI</a>
 
       <nav class="global-nav">
         <ul>
           <li><a href="#background">時代背景</a></li>
           <li><a href="#features">講義の特徴</a></li>
           <li><a href="#ai">AI活用</a></li>
-          <li><a href="#outcomes">学習成果</a></li>
+          <li><a href="#benefits">受講メリット</a></li>
+          <li><a href="#outcomes">習得スキル</a></li>
           <li><a href="#pages">GitHub Pages</a></li>
           <li><a href="#curriculum">カリキュラム</a></li>
         </ul>
@@ -108,8 +110,8 @@
             <span class="number">03 / AI AGENT</span>
             <h3>AIエージェントへの進化</h3>
             <p>
-              AIがコードを提案するだけでなく、ファイルの編集や複数の作業を
-              まとめて実行する仕組みが登場しています。
+              これまでのAIは質問への回答やコードの提案が中心でしたが、
+              現在はファイルの編集や複数の工程の実行を支援するAIエージェントも活用されています。
             </p>
           </article>
 
@@ -162,23 +164,6 @@
         </div>
 
         <div class="feature-grid">
-
-          <article class="feature-card">
-            <div class="feature-icon">AI</div>
-            <h3>バイブコーディングの実践</h3>
-            <p>
-              AIに自然な言葉で指示を出し、コードの生成・修正を繰り返しながらWebサイトを制作する方法を学びます。
-            </p>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon">AG</div>
-            <h3>AIエージェントの活用</h3>
-            <p>
-              具体的な作業をAIに依頼し、ファイル編集や複数の工程を進めるAIエージェントの活用方法を学びます。
-            </p>
-          </article>
-
           <article class="feature-card">
             <div class="feature-icon">01</div>
             <h3>企画・設計からのWeb制作</h3>
@@ -189,6 +174,23 @@
 
           <article class="feature-card">
             <div class="feature-icon">02</div>
+            <h3>バイブコーディングの実践</h3>
+            <p>
+              AIに指示を出し、コードの生成・修正を繰り返しながらWebサイトを制作する方法を学びます。
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">03</div>
+            <h3>AIエージェントの活用</h3>
+            <p>
+              具体的な作業をAIに依頼し、ファイル編集や複数の工程を進めるAIエージェントの活用方法を学びます。
+            </p>
+          </article>
+
+
+          <article class="feature-card">
+            <div class="feature-icon">04</div>
             <h3>Gitによるバージョン管理</h3>
             <p>
               制作データの変更履歴を記録し、過去の状態を確認したり、必要に応じて元に戻したりする方法を学びます。
@@ -196,7 +198,7 @@
           </article>
 
           <article class="feature-card">
-            <div class="feature-icon">03</div>
+            <div class="feature-icon">05</div>
             <h3>GitHubによるデータ管理</h3>
             <p>
               制作したWebサイトをGitHubに保存し、バックアップや共有、継続的な管理を行う方法を学びます。
@@ -204,7 +206,7 @@
           </article>
 
           <article class="feature-card">
-            <div class="feature-icon">04</div>
+            <div class="feature-icon">06</div>
             <h3>GitHub Pagesによる無料公開</h3>
             <p>
               GitHubに保存したWebサイトをインターネット上に公開し、制作物をポートフォリオとして活用する方法を学びます。
@@ -237,8 +239,8 @@
               分からないコードやエラーについてAIに質問し、説明や解決方法を得る基本的な使い方を学びます。
             </p>
             <div class="example">
-              例：このCSSの意味を説明して。<br>
-              例：このエラーの原因を教えて。
+              例：section と article はどのように使い分ける？<br>
+              例：画像が表示されない原因と確認方法を教えて。
             </div>
           </article>
 
@@ -249,20 +251,20 @@
               作りたいWebサイトや機能を言葉で伝え、AIとの対話を通じてコードを生成・修正していきます。
             </p>
             <div class="example">
-              例：画面上部に固定されるナビゲーションを作って。<br>
-              例：スマートフォン表示に対応させて。
+              例：スクロールしても画面上部に固定されるナビゲーションを作って。<br>
+              例：トップに戻るボタンを作って。
             </div>
           </article>
 
           <article class="ai-step">
             <span class="step-number">STEP 03</span>
-            <h3>エージェンティックエンジニアリング</h3>
+            <h3>AIエージェントを活用する</h3>
             <p>
-              AIエージェントに目的や条件を伝え、計画・実行・検証・改善といった一連の作業を協働して進める方法を学びます。
+              AIエージェントに目的や条件を伝え、計画・実行・検証・改善といった一連の開発工程を協働して進める方法を学びます。
             </p>
             <div class="example">
-              例：Webサイト全体の構造を確認し、問題点を洗い出して修正して。<br>
-              例：スマートフォン表示を確認し、必要なHTML・CSSを修正して。
+              例：HTML・CSSの問題点を調査して修正して。<br>
+              例：スマートフォンでレイアウトが崩れる原因を特定して改善して。
             </div>
           </article>
 
@@ -306,24 +308,24 @@
         <div class="section-heading">
           <span class="en">Learning Outcomes</span>
           <h2>習得できるスキル</h2>
-          <p>バイブコーディングやエージェンティックエンジニアリングを取り入れ、企画から公開まで、Webサイト制作の一連の工程を実践できることを目指します。</p>
+          <p>バイブコーディングやAIエージェントの活用を取り入れ、企画から公開まで、Webサイト制作の一連の工程を実践できることを目指します。</p>
         </div>
         <div class="outcome-grid">
           <article class="outcome-card">
             <strong>AI活用力</strong>
-             <p>AIへの指示、コード生成・修正、AIエージェントへの作業依頼ができる。</p>
+            <p>目的に応じた指示をAIに出し、生成されたコードの確認・修正や、AIエージェントへの作業依頼ができる。</p>
           </article>
           <article class="outcome-card">
             <strong>Web制作力</strong>
-            <p>企画・設計から、HTML・CSS・JavaScript、画像・SVGを活用したWebサイト制作ができる。</p>
+            <p>HTML・CSS・JavaScriptを使い、目的に応じたWebサイトや基本的な機能を実装できる。</p>
           </article>
           <article class="outcome-card">
-            <strong>コード理解・改善力</strong>
-            <p>AIが生成したコードの内容を理解し、デバッグや動作確認、改善ができる。</p>
+            <strong>バージョン管理力</strong>
+            <p>Gitで制作データの変更履歴を管理し、GitHubを使ってデータの保存・共有ができる。</p>
           </article>
           <article class="outcome-card">
-            <strong>管理・公開力</strong>
-            <p>Gitによる変更履歴の管理、GitHubでの保存・共有、GitHub PagesでのWebサイト公開ができる。</p>
+            <strong>公開・発信力</strong>
+            <p>GitHub Pagesを利用してWebサイトを公開し、完成した作品をポートフォリオとして活用できる。</p>
           </article>
         </div>
       </div>
@@ -370,7 +372,7 @@
               <tr>
                 <th>JavaScript</th>
                 <td>利用可能</td>
-                <td>利用可能</td>
+                <td>ブラウザー上で動作するJavaScriptを利用可能</td>
               </tr>
               <tr>
                 <th>PHP</th>
@@ -385,7 +387,7 @@
               <tr>
                 <th>公開・更新</th>
                 <td>サーバーへのファイル転送など</td>
-                <td>GitHubへの変更反映を利用</td>
+                <td>GitHubへの変更のpushを契機に更新</td>
               </tr>
             </tbody>
           </table>
@@ -426,7 +428,7 @@
       <div class="container">
         <div class="section-heading">
           <span class="en">Curriculum</span>
-          <h2>講義内容への組み込み</h2>
+          <h2>カリキュラムへの組み込み</h2>
           <p>基礎から段階的に学び、AIとの協働によるWeb制作を通じて、最終的にオリジナルWebサイトの完成・公開を目指します。</p>
         </div>
 
@@ -466,24 +468,24 @@
           </article>
 
           <article class="curriculum-item">
-            <div class="curriculum-period">AI活用</div>
-            <div class="curriculum-content">
-              <h3>エージェンティックエンジニアリングの実践</h3>
-              <p>
-                AIエージェントに制作の目的や条件を伝え、作業の計画・ファイル編集・動作確認・修正など、一連の開発工程を協働して進める方法を学びます。
-              </p>
-              <span class="tag">AIと協働して開発を進める</span>
-            </div>
-          </article>
-
-          <article class="curriculum-item">
             <div class="curriculum-period">Web制作</div>
             <div class="curriculum-content">
               <h3>HTML・CSS・JavaScriptによる実装</h3>
               <p>
                 サイトの基本構造、レイアウト、レスポンシブ対応、メニューやタブ切り替えなどの機能を実装します。ロゴやファビコンなどの素材も活用します。
               </p>
-              <span class="tag">Webサイトを完成させる</span>
+              <span class="tag">Webサイトの基本を形にする</span>
+            </div>
+          </article>
+
+          <article class="curriculum-item">
+            <div class="curriculum-period">AI活用</div>
+            <div class="curriculum-content">
+              <h3>AIエージェントを活用した開発</h3>
+              <p>
+                AIエージェントに制作の目的や条件を伝え、作業の計画・ファイル編集・動作確認・修正など、一連の開発工程を協働して進めます。
+              </p>
+              <span class="tag">AIと協働して開発を進める</span>
             </div>
           </article>
 
